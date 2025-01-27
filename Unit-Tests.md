@@ -1,4 +1,4 @@
-# Writing Tests
+## Introduction
 
 The HappyTree API has a well-defined structure of unit tests for each
 method and each interface made available to the API client. In this
