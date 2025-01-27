@@ -1,3 +1,6 @@
+## Introduction
+This is the checklist for you to follow our standard code. Take note this is not a big deal, instead that, consider this as a set of good recommendations to keep our code standardized.
+
 ## Checklist
 
 - [ ] **Does your code have no internal methods exposed to the API client?**
