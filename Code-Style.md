@@ -1,5 +1,5 @@
 
-# HappyTree API Coding Standards
+## Introduction
 
 The HappyTree API is characterized by being a simple and flexible
 project, in which collaborators have some freedom to help us. To
