@@ -1,3 +1,6 @@
+## Introduction
+For you who want to contribute, here are some basic information about the project and its requirements, dependencies and build command.
+
 ## Requirements
 
 Because it acts on a specific layer of the architecture of a
