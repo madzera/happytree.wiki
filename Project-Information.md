@@ -16,6 +16,13 @@ Both to make use of, as well as to contribute, the requirements are:
 * **SonarLint**: It is optional, but highly recommended to fix code
  issues.
 
+For a code contribution to be successful, it has to pass the
+following steps:
+
+1. **Coding Standards;**
+2. **Unity Tests;**
+3. **Sonar Analysis.**
+
 ## Dependencies
 
 The HappyTree API has only one dependency, which is used to perform
