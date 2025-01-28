@@ -94,7 +94,7 @@ on version, in other words, a version number drives the link among **Issues**,
 **Branches** and **Milestone**.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="./resources/versioning.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0-62/.github/resources/versioning.png"/>
   </a>
 </p>
 
@@ -103,7 +103,7 @@ branch, a respective branch for each release is created, in this case, creating
 the **2.0.0** branch under **main** branch.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="./resources/happytree_branches.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0/.github/resources/happytree_branches.png"/>
   </a>
 </p>
 
