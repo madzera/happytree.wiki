@@ -129,4 +129,4 @@ package.
 ## Questions
 
 Any questions regarding testing, create an **Issue** with the
-*question* or *test* labels, or contact the support.
+*question* or *test* labels.
