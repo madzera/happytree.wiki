@@ -136,7 +136,7 @@ The following workflow consists:
 3. If the user created a new issue, he has to wait the response confirming
 whether the issue was accepted;
 4. If the issue is accepted, then the user forks the code;
-5. The user creates a branch from the current version branch. E.g for 
+5. The user creates a branch from the current version branch. E.g. for 
 v2.0.0 milestone and issue ID 100, the user creates a branch with the name
 **2.0.0-100**;
 6. The user request a pull request for the version branch;
