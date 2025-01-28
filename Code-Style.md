@@ -6,7 +6,6 @@ project, in which collaborators have some freedom to help us. To
 maintain a certain standard and direction, below are just a few
 recommendations of what the project's compliant code would look like.
 
-
 ## Exposure
 
 The most important thing about Coding Standard is the exposure. The
