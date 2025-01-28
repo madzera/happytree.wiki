@@ -1,4 +1,3 @@
-
 ## Introduction
 
 The HappyTree API is characterized by being a simple and flexible
