@@ -72,6 +72,8 @@ When a collaborator publish a new issue, it doesn't mean that the issue will be
 treated immediately, as this issue will receive a feedback by the HappyTree Team,
 represented by black labels and these labels can be:
 
+| Label  | Description  |
+|---|---|
 | status: waiting-for-triage  | Issue which was not seen yet  |
 | status: accepted  | Accepted issue  |
 | status: declined  | Declined issue  |
@@ -82,6 +84,8 @@ will be present in the next release. So, the collaborator has the possibility of
 tracking your issue through the white labels information provided by HappyTree
 Team over the course of time:
 
+| Label  | Description  |
+|---|---|
 | phase: backlog  | Issue that is in backlog phase  |
 | phase: in-progress  | In progress issue  |
 | phase: testing  | Issue in testing phase  |
@@ -94,7 +98,7 @@ on version, in other words, a version number drives the link among **Issues**,
 **Branches** and **Milestone**.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0-62/.github/resources/versioning.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0/.github/resources/versioning.png"/>
   </a>
 </p>
 
