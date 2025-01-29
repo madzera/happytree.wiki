@@ -112,7 +112,7 @@ the **2.0.0** branch under **main** branch.
 </p>
 
 In this way, new features and fixes are made in dedicated branches and merged
-into **2.0.0** branch first before going to **master/main**, ensuring a good
+into **2.0.0** branch first before going to **main**, ensuring a good
 separation between stable and development code.
 
 Knowing the current version which the work will be done, through the milestone,
