@@ -4,9 +4,9 @@ HappyTree API has a contribution organization in a very simple way, without
 bureaucracy. All of this in order to further encourage the act of contributing
 by third parties.
 
-Basically, you as a person who wants to contribute, you just need to fork the
-project and work over the actual version of the project, that version which is
-specified in every reported issue, through the milestone section.
+If you want to contribute, you just need to fork the project and work on the
+current version of the project, which is specified in every reported issue
+through the milestone section.
 
 ## Concepts
 
@@ -20,7 +20,7 @@ branch, known as version branch.** So, there always will have a connection among
 **Issue**, **Milestone** and **Branch** and this link is identified by the
 current version of the API being developed at the moment.
 
-### Milestone
+### Milestones
 
 Each milestone represents a version of the project and have an estimated date to
 be concluded. The project can have the same number of milestone as the project
