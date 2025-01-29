@@ -7,7 +7,7 @@ recommendations of what the project's compliant code would look like.
 
 ## Exposure
 
-The most important thing about Coding Standard is the exposure. The
+The most important thing about code style is the exposure. The
 HappyTree API has a specification indicating that the API only
 publicly exposes classes and methods when a feature for the API
 client is made available, that is:
