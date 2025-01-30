@@ -1,5 +1,6 @@
 ## Introduction
-For you who want to contribute, here are some basic informations about the project requirements, dependencies and build command.
+For you who want to contribute, here are some basic information about
+the project requirements, dependencies and build command.
 
 ## Requirements
 
