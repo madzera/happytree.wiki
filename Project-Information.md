@@ -6,7 +6,7 @@ the project requirements, dependencies and build command.
 
 Because it acts on a specific layer of the architecture of a
 **Java Project**, the HappyTree API has a very limited list of
-requirements, so in addition to being easy to use, the HappyTree API
+requirements, so, in addition to being easy to use, the HappyTree API
 also has an easy installation.
 
 Both to make use of, as well as to contribute, the requirements are:
