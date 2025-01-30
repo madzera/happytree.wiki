@@ -2,7 +2,7 @@
 
 The HappyTree API has a well-defined structure of unit tests for each
 method and each interface made available to the API client. In this
-context, JUnit is adopted for unit testing.
+context, JUnit is adopted for unit tests.
 
 In the first part, will be showed up the unit tests structure. Lastly
 this document will introduce how the collaborators can help us, by
