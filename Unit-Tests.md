@@ -94,8 +94,8 @@ HappyTreeTest -> TreeManagerSuiteTest -> TreeManagerTest
 
 Before starting, the most important recommendation is below:
 
-> Each interface (mentioned above) method **must** have at least one
-test in the happy scenario.
+> Each interface (mentioned in [this section](#the-unit-tests-structure)) method
+**must** have at least one test in the happy scenario.
 
 Following are other recommendations:
 
