@@ -79,8 +79,8 @@ in the root level of the test package.
 Just as [HappyTree](../../src/main/java/com/madzera/happytree/core/HappyTree.java)
 represents an entry class for the API, **HappyTreeTest** represents
 an entry test class to perform all unit tests of the HappyTree API.
-It seems like a *Master Suited Test Class*. Every new suited test
-class has to be added to the **HappyTreeTest**.
+It seems like a *Master Suited Test Class*. **Every new suited test
+class has to be added to the HappyTreeTest.**
 
 ```
 HappyTreeTest -> TreeManagerSuiteTest -> TreeManagerTest
