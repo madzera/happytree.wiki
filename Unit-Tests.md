@@ -12,7 +12,7 @@ determining standards/recommendations of writing tests.
 
 Currently, the HappyTree API provides to the API client, four
 interfaces for handling trees. Each interface contains a set of
-services (methods) that helps the API Client to handle trees. Those
+services (methods) that help the API Client to handle trees. Those
 interfaces are:
 
 * [Element](../../src/main/java/com/madzera/happytree/Element.java)
