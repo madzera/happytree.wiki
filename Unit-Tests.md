@@ -37,7 +37,7 @@ organization. You can feel free to create sub packages inside
 
 These tests are fundamentals for each available service provided by
 their respective interfaces. So, each interface are represented by
-a package, and each package can contain:
+a package, and each package can contains:
 
 * The happy scenario tests (mandatory);
 * The alternative scenario tests (optional);
