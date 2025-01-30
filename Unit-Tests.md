@@ -128,5 +128,5 @@ package.
 
 ## Questions
 
-Any questions regarding testing, create an **Issue** with the
-*question* or *test* labels.
+Any questions regarding tests, create an **Issue** with the *question* or *test*
+labels.
