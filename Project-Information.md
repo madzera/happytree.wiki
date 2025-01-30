@@ -4,32 +4,32 @@ the project requirements, dependencies and build command.
 
 ## Requirements
 
-Because it acts on a specific layer of the architecture of a
-**Java Project**, the HappyTree API has a very limited list of
-requirements, so, in addition to being easy to use, the HappyTree API
-also has an easy installation.
+Because it acts on a specific layer of the architecture of a **Java Project**,
+the HappyTree API has a very limited list of requirements, so, in addition to
+being easy to use, the HappyTree API almost has not requirements.
 
-Both to make use of, as well as to contribute, the requirements are:
+To use the HappyTree API as project dependency, you just need of **Java 8**.
+
+To contribute for the HappyTree API, the requirements are:
 
 * **Java 8**;
 * **Maven 3.6.x**;
-* **The Java and Maven environment variables must be well configured ($JAVA_HOME, $MAVEN_HOME and $PATH).**
-* **SonarLint**: It is optional, but highly recommended to fix code
- issues.
+* **The Java and Maven environment variables must be well configured
+($JAVA_HOME, $MAVEN_HOME and $PATH).**
+* **SonarLint**: It is optional, but highly recommended to fix code issues.
 
-For a code contribution to be successful, it has to pass the
-following steps:
+For a code contribution to be successful, it has to pass the following steps:
 
 1. **Coding Standards;**
 2. **Unity Tests;**
 3. **Sonar Analysis.**
 
-## Dependencies
+### Dependencies
 
-The HappyTree API has only one dependency, which is used to perform
-unit tests:
+The HappyTree API has two dependencies:
 
-* **JUnit 4.13.1**.
+* **JUnit 4.13.1** for unit tests;
+* **Jackson 2.17.2** for conversions from Java objects.
 
 ## Code structure
 
