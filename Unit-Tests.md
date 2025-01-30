@@ -82,12 +82,17 @@ an entry test class to perform all unit tests of the HappyTree API.
 It seems like a *Master Suited Test Class*. **Every new suited test
 class has to be added to the HappyTreeTest.**
 
-Example:
 ```
-HappyTreeTest -> TreeManagerSuiteTest -> TreeManagerTest
-                                      -> TreeManagerAlternativeTest
-                                      -> TreeManagerErrorTest
-              -> TreeSessionSuiteTest -> TreeSessionTest
+HappyTreeTest -> TreeManagerSuiteTest     -> TreeManagerTest
+                                          -> TreeManagerAlternativeTest
+                                          -> TreeManagerErrorTest
+              -> ElementSuiteTest         -> ElementTest
+                                          -> ElementAlternativeTest
+              -> TreeSessionSuiteTest     -> TreeSessionTest
+              -> TreeTransactionSuiteTest -> TreeTransactionTest
+                                          -> TreeTransactionAlternativeTest
+                                          -> TreeTransactionErrorTest
+
 ```
 
 ## Standards
