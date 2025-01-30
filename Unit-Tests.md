@@ -97,23 +97,20 @@ Before starting, the most important recommendation is below:
 > Each interface (mentioned in [this section](#the-unit-tests-structure)) method
 **must** have at least one test in the happy scenario.
 
-Following are other recommendations:
+The recommendations are:
 
-* If your test is related to an interface of which the API client is
- integrated, your test must be located within the respective package
- to which the interface in question is represented.
-* Implement your test and place it within the class to which the type
- of scenario the test indicates.
-* It is highly recommended that the name of the test method matches
- something close to the method name of the interface to which the
- test refers. If, in addition, it is an error or alternative test, it
- would be appropriate to concatenate with "_" plus the description of
- the situation:
- 	* e.g: <code>public void foo_nullArgument()</code>.
-* It is highly recommended to write comments, compatible with the
- **Javadoc** convention, and define the following criteria within the
- comments:
- 	* The interface method to which the test refers;
+* If your test is related with one of those API interfaces, your test must be
+located within the respective package related to its respective interface.
+* Implement your test and place it within the class to which the type of
+scenario the test indicates (happy, alternative or error scenarios).
+* It is highly recommended that the name of the test method matches something
+close to the method name of the interface to which the test refers. If, in
+addition, it is an error or alternative test, it would be appropriate to
+concatenate with "_" plus the description of the situation:
+ 	* e.g: <code>public void updateElement_nullArgument()</code>.
+* It is highly recommended to write comments, compatible with the **Javadoc**
+convention, and define the following criteria within the comments:
+ 	* The interface method which the test refers;
  	* A quick description of the test objective;
  	* A quick description of what is expected from the test;
  	* The enumerated steps of what the test does.
