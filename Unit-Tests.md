@@ -72,7 +72,7 @@ scenarios, a short description is recommended. Example: **updateElement()**.
 
 ### Main Test Class
 
-The main test class of the HappyTree API is in:
+The main test class of the HappyTree API is
 [HappyTreeTest](../../src/test/java/com/madzera/happytree/HappyTreeTest.java)
 in the root level of the test package.
 
