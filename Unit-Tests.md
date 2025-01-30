@@ -30,7 +30,8 @@ perform any type of tests for the HappyTree API here. The test
 classes are localized in: [demo](../../src/test/java/com/madzera/happytree/demo).
 
 Already, there are **model** and **util** sub-packages, for better
-organization.
+organization. You can feel free to create sub packages inside
+**demo**.
 
 ### API client interfaces tests
 
