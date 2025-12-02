@@ -162,9 +162,11 @@ The following workflow consists of:
 3. If the collaborator created a new issue, he has to wait for the response confirming
 whether the issue was accepted;
 4. If the issue is accepted, then the collaborator forks the code;
-5. The collaborator creates a branch from the current version branch (e.g., for 
-2.0.0-SNAPSHOT milestone and issue ID 100, the branch name would be **2.0.0-100**);
-6. The collaborator requests a pull request for the current version branch;
+5. The collaborator creates a branch from the current snapshot version branch
+(e.g., 2.0.0-SNAPSHOT for v2.0.0 milestone and issue ID 100, the branch name
+would be **2.0.0-100**);
+6. The collaborator requests a pull request for the current snapshot version
+branch;
 7. If the collaborator's pull request is accepted, he is able to track his changes
 through the white label feedback indicating whether the issue has the *done*
 label.
