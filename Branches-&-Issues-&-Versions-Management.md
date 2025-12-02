@@ -1,4 +1,5 @@
-HappyTree API has a contribution organization in a very simple way, without
+
+The HappyTree API has a contribution organization in a very simple way, without
 bureaucracy. All of this is done to further encourage the act of contributing
 by third parties.
 
@@ -108,7 +109,7 @@ Team over the course of time:
 | phase: backlog  | Issue that is in backlog phase  |
 | phase: in-progress  | In progress issue  |
 | phase: testing  | Issue in testing phase  |
-| phase: done  | Issue that is concluded and will be in next release  |
+| phase: done  | Issue that is concluded and will be in the next release  |
 
 ### Branches
 
@@ -117,7 +118,7 @@ on version; in other words, a version number drives the link among **Issues**,
 **Branches** and **Milestone**.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0/.github/resources/versioning.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/blob/2.0.0/.github/resources/versioning.png"/>
   </a>
 </p>
 
@@ -126,7 +127,7 @@ branch, a respective branch for each release is created; in this case, creating
 the **2.0.0** branch under the **main** branch.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/tree/2.0.0/.github/resources/happytree_branches.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/blob/2.0.0/.github/resources/happytree_branches.png"/>
   </a>
 </p>
 
@@ -137,8 +138,9 @@ separation between stable and development code.
 Knowing the current version on which the work will be done, through the milestone,
 there will be only one branch below the **main**, and its name will represent
 the current version. **All developments, made by HappyTree Team and external
-collaborators must be children of this branch.** In an example of v2.0.0, the
-**main** branch will have only one branch child called **2.0.0**.
+collaborators, must be children of this branch's snapshot.** In an example
+of v2.0.0, the **main** branch will have only one branch child called **2.0.0**
+and below this, **2.0.0-SNAPSHOT**.
 
 Below the version branch, **2.0.0**, the collaborator creates his branch with no
 restriction, but as a recommendation, it will be nice if the created branch
@@ -159,9 +161,8 @@ The following workflow consists of:
 3. If the collaborator created a new issue, he has to wait for the response confirming
 whether the issue was accepted;
 4. If the issue is accepted, then the collaborator forks the code;
-5. The collaborator creates a branch from the current version branch. E.g. for 
-v2.0.0 milestone and issue ID 100, and then creates a branch with the name
-**2.0.0-100**;
+5. The collaborator creates a branch from the current version branch (e.g., for 
+2.0.0-SNAPSHOT milestone and issue ID 100, the branch name would be **2.0.0-100**);
 6. The collaborator requests a pull request for the current version branch;
 7. If the collaborator's pull request is accepted, he is able to track his changes
 through the white label feedback indicating whether the issue has the *done*
