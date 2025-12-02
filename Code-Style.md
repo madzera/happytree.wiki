@@ -12,7 +12,7 @@ HappyTree API has a specification indicating that the API only
 publicly exposes classes and methods when a feature for the API
 client is made available, that is:
 
-> Do nor expose to the API client what they don't need to know.
+> Do not expose to the API client what they don't need to know.
 
 There are two main packages for implementing HappyTree API
 functionality. The **happytree** root package, of which the API
@@ -20,7 +20,7 @@ client uses the functionalities through the interfaces and the
 **core** package, which represents the internal package and which
 ***must not be exposed to the API client***.
 
-This is the only standard in which collaborators must follow strictly
+This is the only standard that collaborators must follow strictly
 in order not to violate the HappyTree API specifications.
 
 In a class, the order of its members is:
@@ -56,7 +56,7 @@ API.
 ### Annotation Package
 
 Represents the package of Java annotations that indicate to a class
-in which its objects are liable to be transformed into a tree. Also,
+whose objects are liable to be transformed into a tree. Also,
 this package is public to the API client.
 
 #### When to code?
@@ -94,12 +94,12 @@ The core package consists of:
 #### When to code?
 
 The collaborator has the freedom to develop or correct any problem at
-any time, as long as he does not expose the details to the API client
-and writes a legible and easy to understand code.
+any time, as long as they do not expose the details to the API client
+and write legible and easy-to-understand code.
 
 ### ATP Package
 
-This package is inside of the Core Package. It aims to separate from
+This package is inside the Core Package. It aims to separate from
 the Core Package what is only related to the
 **API Transformation Process** (ATP).
 
@@ -113,39 +113,39 @@ The encoding used in the HappyTree API is UTF-8.
 
 ## Naming Conventions
 
-In the most part, the HappyTree API follows the
+For the most part, the HappyTree API follows the
 [Oracle Code Conventions](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
 
 ### Classes/Interfaces
 
 * Names of classes or interfaces in the HappyTree API represent nouns
- and each spelled word has its first letter in capital letter;
-* There are not "$", "_" and numbers.
+ and each spelled word has its first letter capitalized;
+* There are no "$", "_", or numbers.
 
 ### Methods
 
-* Method names usually indicate verb (not necessarily);
+* Method names usually indicate a verb (not necessarily);
 * The first letter must always be lowercase;
-* After the first spelled word, all words have the first letter in
- capital letter;
-* There are not "$", "_" and numbers.
+* After the first spelled word, all words have the first letter
+ capitalized;
+* There are no "$", "_", or numbers.
 
 ### Variables
 
-* Variable names must represent the context it has in a method or
+* Variable names must represent the context they have in a method or
  class;
 * The first letter must always be lowercase;
-* After the first spelled word, all words have the first letter in
- capital letter;
-* There are not "$", "_" and numbers.
+* After the first spelled word, all words have the first letter
+ capitalized;
+* There are no "$", "_", or numbers.
 
 ### Constants
 
-* Method constants must follow the same as variables;
+* Method constants must follow the same rules as variables;
 * Class constants are all capitalized;
 * If this is a class constant, each spelled word is separated by "_"
- e.g <code>DEFAULT_VERSION</code>;
-* There are not "$", "_" and numbers.
+ e.g. <code>DEFAULT_VERSION</code>;
+* There are no "$", "_", or numbers.
 
 ## Indentation
 
@@ -188,7 +188,7 @@ public class Example {
 
 ### Brackets
 
-The braces is used beside of the class instead the variable.
+The braces are used next to the class instead of the variable.
 
 Compliant:
 
@@ -260,9 +260,9 @@ if(!foo) {
 
 ### Braces
 
-Braces always are used on the same line of a class or interface,
-method bodies and constructor bodies, *if* statement, *for-do-while*
-loop, *switch*, etc.
+Braces are always used on the same line as a class or interface,
+method bodies and constructor bodies, *if* statements, *for-do-while*
+loops, *switch*, etc.
 
 Compliant:
 
