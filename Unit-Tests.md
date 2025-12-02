@@ -4,13 +4,13 @@ The HappyTree API has a well-defined structure of unit tests for each
 method and each interface made available to the API client. In this
 context, JUnit is adopted for unit tests.
 
-In the first part, will be shown up the unit tests structure. Lastly
-this document will introduce how the collaborators can help us, by
-determining standards/recommendations of writing tests.
+In the first part, the unit tests structure will be shown. Finally,
+this document will explain how collaborators can help us by
+following standards/recommendations for writing tests.
 
 ## The unit tests structure
 
-Currently, the HappyTree API provides to the API client, four
+Currently, the HappyTree API provides the API client with four
 interfaces for handling trees. Each interface contains a set of
 services (methods) that help the API Client to handle trees. Those
 interfaces are:
@@ -20,29 +20,29 @@ interfaces are:
 * [TreeTransaction](../../src/main/java/com/madzera/happytree/TreeTransaction.java)
 * [TreeSession](../../src/main/java/com/madzera/happytree/TreeSession.java)
 
-With this in mind, the unit tests structure are based in two types of
+With this in mind, the unit tests structure is based on two types of
 tests:
 
 ### Demo tests
 
 They are customized tests, free of any rule. Any collaborator can
 perform any type of tests for the HappyTree API here. The test
-classes are localized in: [demo](../../src/test/java/com/madzera/happytree/demo).
+classes are located in: [demo](../../src/test/java/com/madzera/happytree/demo).
 
-Already, there are **model** and **util** sub-packages, for better
-organization. You can feel free to create sub packages inside
+Already, there are **model** and **util** sub-packages for better
+organization. You can feel free to create subpackages inside
 **demo**.
 
 ### API client interfaces tests
 
-These tests are fundamentals for each available service provided by
-their respective interfaces. So, each interface are represented by
-a package, and each package can contains:
+These tests are fundamental for each available service provided by
+their respective interfaces. So, each interface is represented by
+a package, and each package can contain:
 
 * The happy scenario tests (mandatory);
 * The alternative scenario tests (optional);
 * The error scenario tests (optional);
-* The suited test class to run whole the tests from a package which
+* The suited test class to run all the tests from a package which
  represents an interface (mandatory).
 
 #### Nomenclature
@@ -60,7 +60,7 @@ For happy scenario, the **[Scenario Test]** is omitted.
 * **Suited Test Class:** *TreeManagerSuiteTest*
 
 For methods, the name of the test method matches the interface method
-which this test refers. When testing an alternative or error
+to which this test refers. When testing alternative or error
 scenarios, a short description is recommended. Example: **updateElement()**.
 
 
@@ -104,7 +104,7 @@ Before starting, the most important recommendation is below:
 
 The recommendations are:
 
-* If your test is related with one of those API interfaces, your test must be
+* If your test is related to one of those API interfaces, your test must be
 located within the respective package related to its respective interface.
 * Implement your test and place it within the class to which the type of
 scenario the test indicates (happy, alternative or error scenarios).
@@ -133,5 +133,5 @@ package.
 
 ## Questions
 
-Any questions regarding tests, create an **Issue** with the *question* or *test*
+For any questions regarding tests, create an **Issue** with the *question* or *test*
 labels.
