@@ -100,16 +100,17 @@ represented by black labels; these labels can be:
 | status: declined-duplicate  | Declined. Duplicate issue  |
 
 After the collaborator has their issue accepted, this issue
-will certainly be present in the next release. So, the collaborator has the possibility of
-tracking their issue through the white label information provided by the HappyTree
-Team over the course of time:
+will certainly be present in the current or next release. So, the collaborator
+has the possibility of tracking their issue through the white label information
+provided by the HappyTree Team over the course of time:
 
 | Label  | Description  |
 |---|---|
 | phase: backlog  | Issue that is in backlog phase  |
 | phase: in-progress  | In progress issue  |
 | phase: testing  | Issue in testing phase  |
-| phase: done  | Issue that is concluded and will be in the next release  |
+| phase: done  | Issue that is concluded and will be in the current release  |
+| phase: next-release  | Issue that will be in the next release  |
 
 ### Branches
 
