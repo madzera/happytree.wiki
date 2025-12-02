@@ -1,5 +1,5 @@
 ## Introduction
-This is the checklist for you to follow our standard code. Take note this is not a big deal, instead that, consider this as a set of good recommendations to keep our code standardized.
+This is the checklist for you to follow our standard code. Note that this is not a big deal; instead, consider this as a set of good recommendations to keep our code standardized.
 
 ## Checklist
 
@@ -10,7 +10,7 @@ This is the checklist for you to follow our standard code. Take note this is not
 - [ ] Did your changes maintain the order of the members of the changed classes?
 - [ ] Does each class member have the correct access modifier order?
 - [ ] Did you run the **HappyTreeTest** before *Pull Request*?
-- [ ] Did you run the **SonarLint** to confirm that there aren't opened code issues?
+- [ ] Did you run **SonarLint** to confirm that there are no open code issues?
 - [ ] Has your code respected the 80 character edge margin in the text editor?
 - [ ] Has your code complied with our class name standard?
 - [ ] Has your code complied with our method name standard?
