@@ -1,7 +1,7 @@
 ## Introduction
 
 HappyTree API has a contribution organization in a very simple way, without
-bureaucracy. All of this in order to further encourage the act of contributing
+bureaucracy. All of this is done to further encourage the act of contributing
 by third parties.
 
 If you want to contribute, you just need to fork the project and work on the
@@ -11,23 +11,23 @@ through the milestone section.
 ## Concepts
 
 Every contribution is inserted within the **Issue** context which can be reported
-by anyone and this **Issue** is related with the actual **Milestone** of the
+by anyone and this **Issue** is related to the actual **Milestone** of the
 project. Each **Milestone** represents a version number (the current
 **Milestone** is 2.0.0), the official API version being developed at the moment.
-Also, for each **Milestone**, there always will exist its respective **Branch**,
+Also, for each **Milestone**, there will always exist its respective **Branch**,
 in this case named **2.0.0**, and **every development must be done under this
-branch, known as version branch.** So, there always will have a connection among
+branch, known as version branch.** So, there will always be a connection among
 **Issue**, **Milestone** and **Branch** and this link is identified by the
 current version of the API being developed at the moment.
 
 ### Milestones
 
-Each milestone represents a version of the project and have an estimated date to
+Each milestone represents a version of the project and has an estimated date to
 be concluded. The project can have the same number of milestones as the project
 versions, being currently the version **2.0.0**.
 
-The milestone is a concept that is used only for internal purpose, the external
-collaborators can not handle it.
+The milestone is a concept that is used only for internal purposes; the external
+collaborators cannot handle it.
 
 ### Issues
 
@@ -36,16 +36,16 @@ issues:
   - By a template;
   - By creating an empty issue.
 
-When the collaborator push the button to create a new issue, he will going to a
+When the collaborator pushes the button to create a new issue, he will go to a
 page to specify the type of the issue through a template or just create a new
 empty issue.
 
-By selecting a template, it automatically will generate all inputs that the
-collaborator needs to fill, there is no worries here.
+By selecting a template, it will automatically generate all inputs that the
+collaborator needs to fill; there is no need to worry here.
 
-Another option occurs when the collaborator decides to create a empty issue
-without templates. To do this, the collaborator has to respect some rules, for
-better comprehension and ideas organization. just put in the title, the
+Another option occurs when the collaborator decides to create an empty issue
+without templates. To do this, the collaborator has to respect some rules for
+better comprehension and organization of ideas. Just put in the title the
 prefix corresponding to the current *Milestone* version, for example:
 **[2.0.0] - Print Hello World**. It is very important that this prefix
 (**[2.0.0] -**) be placed.
@@ -61,13 +61,13 @@ define what each issue proposes:
 | type: documentation  | Issue for API doc and .md Files  |
 | type: enhancement  | Issue for improvements and refactoring  |
 | type: feature  | Issue for new functionality/feature  |
-| type: question  | I've a question  |
-| type: suggestion  | Give us any suggestion about everything  |
+| type: question  | I have a question  |
+| type: suggestion  | Give us any suggestion about anything  |
 | type: test  | Issue for unit test  |
 | type: urgent-bug  | Notification for high priority bug  |
 
-Whatever the type of the issue, the collaborator may feel free to organize ideas
-as he wishes, with the exceptions of the **type: bug** and **type: urgent-bug**
+Regardless of the type of issue, the collaborator may feel free to organize ideas
+as he wishes, with the exception of the **type: bug** and **type: urgent-bug**
 issues. Those types deserve special treatment in its description, because it
 facilitates the work of correcting bugs if an issue, in its description, has
 the following topics in this order:
@@ -79,12 +79,12 @@ the following topics in this order:
 3. What was expected to happen;
 	* Describe in an objective and summarized way the result that was expected.
 4. Steps.
-	* List and detail the step-by-step of what was done, if	preferable, with
+	* List and detail the step-by-step of what was done, if preferable, with
 	some screenshots.
 
-When a collaborator publishes a new issue, it doesn't mean that the issue will be
-treated immediately, as this issue will receive a feedback by the HappyTree Team,
-represented by black labels and these labels can be:
+When a collaborator publishes a new issue, it does not mean that the issue will be
+treated immediately, as this issue will receive feedback from the HappyTree Team,
+represented by black labels; these labels can be:
 
 | Label  | Description  |
 |---|---|
@@ -93,9 +93,9 @@ represented by black labels and these labels can be:
 | status: declined  | Declined issue  |
 | status: declined-duplicate  | Declined. Duplicate issue  |
 
-After the collaborator have your issue been accepted, for sure that this issue
-will be present in the next release. So, the collaborator has the possibility of
-tracking your issue through the white labels information provided by HappyTree
+After the collaborator has their issue accepted, this issue
+will certainly be present in the next release. So, the collaborator has the possibility of
+tracking their issue through the white label information provided by the HappyTree
 Team over the course of time:
 
 | Label  | Description  |
@@ -107,8 +107,8 @@ Team over the course of time:
 
 ### Branches
 
-HappyTree API strategy of handling development branches consists in work based
-on version, in other words, a version number drives the link among **Issues**,
+HappyTree API strategy of handling development branches consists of working based
+on version; in other words, a version number drives the link among **Issues**,
 **Branches** and **Milestone**.
 
 <p align="center">
@@ -129,35 +129,35 @@ In this way, new features and fixes are made in dedicated branches and merged
 into **2.0.0** branch first before going to **main**, ensuring a good
 separation between stable and development code.
 
-Knowing the current version which the work will be done, through the milestone,
-there will have only a branch below the **main**, and its name will represent
+Knowing the current version on which the work will be done, through the milestone,
+there will be only one branch below the **main**, and its name will represent
 the current version. **All developments, made by HappyTree Team and external
 collaborators must be child of this branch.** In a example of the v2.0.0, the
 **main** branch will have only one branch child called **2.0.0**.
 
-Below of version branch, **2.0.0**, the collaborator creates his branch with no
-restriction, but as a recommendation, it will be nice whether the created branch
+Below the version branch, **2.0.0**, the collaborator creates his branch with no
+restriction, but as a recommendation, it will be nice if the created branch
 follows the format: **2.0.0-issueId**, where *issueId* is the GitHub Issue ID
 reported by any user. For example, if there is an Issue #100, the branch name
 would be **2.0.0-100**.
 
 ## Workflow
 
-The user who wish to contribute follows a workflow partially described in those
-previous sections. The workflow summary consist in creating/working over a issue,
-that belongs to a version represented by a milestone and his commit is done over
-a branch that is inside of another branch that represents the own version.
+The user who wishes to contribute follows a workflow partially described in those
+previous sections. The workflow summary consists of creating/working on an issue
+that belongs to a version represented by a milestone, and their commit is done on
+a branch that is inside another branch that represents the version itself.
 
-The following workflow consists:
-1. The collaborator who will contribute create an issue or open an existing issue;
-2. The collaborator see/associates the current milestone (version) being developed;
+The following workflow consists of:
+1. The collaborator who will contribute creates an issue or opens an existing issue;
+2. The collaborator sees/associates the current milestone (version) being developed;
 3. If the collaborator created a new issue, he has to wait the response confirming
 whether the issue was accepted;
 4. If the issue is accepted, then the collaborator forks the code;
 5. The collaborator creates a branch from the current version branch. E.g. for 
 v2.0.0 milestone and issue ID 100, and then creates a branch with the name
 **2.0.0-100**;
-6. The collaborator request a pull request for the current version branch;
+6. The collaborator requests a pull request for the current version branch;
 7. If the collaborator's pull request is accepted, he is able to track his changes
-through the white label feedback indicating whether the issue is with *done*
+through the white label feedback indicating whether the issue has the *done*
 label.
