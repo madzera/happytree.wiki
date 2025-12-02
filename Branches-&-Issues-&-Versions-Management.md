@@ -143,11 +143,11 @@ collaborators, must be children of this branch's snapshot.** In an example
 of v2.0.0, the **main** branch will have only one branch child called **2.0.0**
 and below this, **2.0.0-SNAPSHOT**.
 
-Below the version branch, **2.0.0**, the collaborator creates his branch with no
-restriction, but as a recommendation, it will be nice if the created branch
-follows the format: **2.0.0-issueId**, where *issueId* is the GitHub Issue ID
-reported by any user. For example, if there is an Issue #100, the branch name
-would be **2.0.0-100**.
+Below the snapshot version branch, **2.0.0-SNAPSHOT**, the collaborator creates
+his branch with no restriction, but as a recommendation, it will be nice if the
+created branch follows the format: **2.0.0-issueId**, where *issueId* is the
+GitHub Issue ID reported by any user. For example, if there is an Issue #100,
+the branch name would be **2.0.0-100**.
 
 ## Workflow
 
