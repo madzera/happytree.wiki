@@ -1,16 +1,16 @@
 ## Introduction
-For you who want to contribute, here are some basic information about
-the project requirements, dependencies and build command.
+If you want to contribute, here is some basic information about
+the project requirements, dependencies, and build commands.
 
 ## Requirements
 
 Because it acts on a specific layer of the architecture of a **Java Project**,
-the HappyTree API has a very limited list of requirements, so, in addition to
-being easy to use, the HappyTree API almost has not requirements.
+the HappyTree API has a very limited list of requirements; in addition to
+being easy to use, the HappyTree API has almost no requirements.
 
-To use the HappyTree API as project dependency, you just need of **Java 8**.
+To use the HappyTree API as a project dependency, you just need **Java 8**.
 
-To contribute for the HappyTree API, the requirements are:
+To contribute to the HappyTree API, the requirements are:
 
 * **Java 8**;
 * **Maven 3.6.x**;
@@ -21,7 +21,7 @@ To contribute for the HappyTree API, the requirements are:
 For a code contribution to be successful, it has to pass the following steps:
 
 1. **Coding Standards;**
-2. **Unity Tests;**
+2. **Unit Tests;**
 3. **Sonar Analysis.**
 
 ### Dependencies
