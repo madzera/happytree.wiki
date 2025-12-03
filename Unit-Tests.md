@@ -123,7 +123,7 @@ convention, and define the following criteria within the comments:
 ### Example
 
 <p align="center">
-  <img alt="Example of a test comment" src="../resources/ex_unit_test_comment.png"/>
+  <img alt="Example of a test comment" src="[../resources/ex_unit_test_comment.png](https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png)"/>
   </a>
 </p>
 
