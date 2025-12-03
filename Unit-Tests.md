@@ -27,7 +27,7 @@ tests:
 
 They are customized tests, free of any rule. Any collaborator can
 perform any type of tests for the HappyTree API here. The test
-classes are located in: [demo](../../src/test/java/com/madzera/happytree/demo).
+classes are located in: [demo](https://github.com/madzera/happytree/tree/main/src/test/java/com/madzera/happytree/demo).
 
 Already, there are **model** and **util** sub-packages for better
 organization. You can feel free to create subpackages inside
