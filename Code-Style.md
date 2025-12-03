@@ -56,7 +56,7 @@ API.
 ### Annotation Package
 
 Represents the package of Java annotations that indicate to a class
-whose objects are liable to be transformed into a tree. Also,
+whose objects are liable to be transformed into a node tree. Also,
 this package is public to the API client.
 
 #### When to code?
