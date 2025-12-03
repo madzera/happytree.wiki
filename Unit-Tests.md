@@ -15,10 +15,10 @@ interfaces for handling trees. Each interface contains a set of
 services (methods) that help the API Client to handle trees. Those
 interfaces are:
 
-* [Element](../../src/main/java/com/madzera/happytree/Element.java)
-* [TreeManager](../../src/main/java/com/madzera/happytree/TreeManager.java)
-* [TreeTransaction](../../src/main/java/com/madzera/happytree/TreeTransaction.java)
-* [TreeSession](../../src/main/java/com/madzera/happytree/TreeSession.java)
+* [Element](https://github.com/madzera/happytree/blob/main/src/main/java/com/madzera/happytree/Element.java)
+* [TreeManager](https://github.com/madzera/happytree/blob/main/src/main/java/com/madzera/happytree/TreeManager.java)
+* [TreeTransaction](https://github.com/madzera/happytree/blob/main/src/main/java/com/madzera/happytree/TreeTransaction.java)
+* [TreeSession](https://github.com/madzera/happytree/blob/main/src/main/java/com/madzera/happytree/TreeSession.java)
 
 With this in mind, the unit tests structure is based on two types of
 tests:
