@@ -73,10 +73,10 @@ scenarios, a short description is recommended. Example: **updateElement()**.
 ### Main Test Class
 
 The main test class of the HappyTree API is
-[HappyTreeTest](../../src/test/java/com/madzera/happytree/HappyTreeTest.java)
+[HappyTreeTest](https://github.com/madzera/happytree/blob/main/src/test/java/com/madzera/happytree/HappyTreeTest.java)
 in the root level of the test package.
 
-Just as [HappyTree](../../src/main/java/com/madzera/happytree/core/HappyTree.java)
+Just as [HappyTree](https://github.com/madzera/happytree/blob/main/src/main/java/com/madzera/happytree/core/HappyTree.java)
 represents an entry class for the API, **HappyTreeTest** represents
 an entry test class to perform all unit tests of the HappyTree API.
 It seems like a *Master Suited Test Class*. **Every new suited test
