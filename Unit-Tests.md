@@ -121,7 +121,9 @@ convention, and define the following criteria within the comments:
  	* The enumerated steps of what the test does.
  	
 ### Example
-(https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png)
+<p align="center">
+  <img alt="Example of a test comment" href="https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png"/>
+</p>
 
 * It is not recommended to change tests already implemented.
 * If your test is just a **demo**, it should be located in the demo
