@@ -122,7 +122,8 @@ convention, and define the following criteria within the comments:
  	
 ### Example
 <p align="center">
-  <img alt="Example of a test comment" href="https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png"/>
+  <img alt="Example of commentaries" src="https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png"/>
+  </a>
 </p>
 
 * It is not recommended to change tests already implemented.
