@@ -36,8 +36,8 @@ The HappyTree API has two dependencies:
 
 HappyTree API is structured into different directories:
 
-- [`src/main`](./src/main/java/com/madzera/happytree): API code.
-- [`src/test`](./src/test/java/com/madzera/happytree): JUnit test code.
+- [`src/main`](https://github.com/madzera/happytree/tree/main/src/main/java/com/madzera/happytree): API code.
+- [`src/test`](https://github.com/madzera/happytree/tree/main/src/test/java/com/madzera/happytree): JUnit test code.
 
 ### Build
 
