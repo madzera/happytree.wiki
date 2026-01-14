@@ -112,7 +112,7 @@ versions. In other words, a version number drives the relationship among
 **Issues**, **Branches**, and **Milestone**.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="./.github/resources/versioning.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/blob/2.0.0/.github/resources/versioning.png"/>
   </a>
 </p>
 
@@ -143,7 +143,7 @@ is the GitHub Issue ID reported by any user. For example, if there is an Issue
 #100, the branch name would be **2.0.0-100**.
 
 <p align="center">
-  <img alt="Image of version 2.0.0" src="./.github/resources/happytree_branches.png"/>
+  <img alt="Image of version 2.0.0" src="https://github.com/madzera/happytree/blob/2.0.0/.github/resources/happytree_branches.png"/>
   </a>
 </p>
 
