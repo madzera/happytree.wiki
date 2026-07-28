@@ -5,7 +5,7 @@ which collaborators have some freedom to help us. To maintain a certain standard
 and direction, below are just a few recommendations of what the project's
 compliant code would look like.
 
-### Exposure
+## Exposure
 
 The most important thing about code style is the exposure. The HappyTree API
 has a specification indicating that the API only publicly exposes classes and
@@ -37,40 +37,40 @@ In a class, the order of the access modifiers is:
 3. default;
 4. private.
 
-### Packages
+## Packages
 
 The HappyTree API has 5 Java class packages:
 
-#### HappyTree Package (Root)
+### HappyTree Package (Root)
 
 Represents the main package that will serve as an interface for the API client.
 In this package it is only allowed to have interfaces, which represent the
 HappyTree API functionalities.
 
-##### When to code?
+#### When to code?
 
 When, and only when, new functionality is assigned to the HappyTree API.
 
-#### Annotation Package
+### Annotation Package
 
 Represents the package of Java annotations that indicate that a class whose
 objects are liable to be transformed into a tree. Also, this package is public
 to the API client.
 
-##### When to code?
+#### When to code?
 
 When there is a need to write a new annotation for a new feature.
 
-#### Exception Package
+### Exception Package
 
 Package that stores the HappyTree API exception classes. In addition, this
 package is public to the API client so that the API client can handle exceptions.
 
-##### When to code?
+#### When to code?
 
 When there is a need to designate a new exception.
 
-#### Core Package
+### Core Package
 
 Represents the most important package of the HappyTree API. This is where all
 the implemented specifications of the HappyTree API are contained.
@@ -87,51 +87,51 @@ The core package consists of:
 * Factory;
 * Utils & Helpers.
 
-##### When to code?
+#### When to code?
 
 The collaborator has the freedom to develop or correct any problem at any time,
 as long as he does not expose the details to the API client and writes a legible
 and easy-to-understand code.
 
-#### ATP Package
+### ATP Package
 
 This package is inside of the Core Package. It aims to separate from the Core
 Package what is only related to the **API Transformation Process** (ATP).
 
-##### When to code?
+#### When to code?
 
 The same as for the Core Package.
 
-### Encoding
+## Encoding
 
 The encoding used in the HappyTree API is UTF-8.
 
-### Naming Conventions
+## Naming Conventions
 
 For the most part, the HappyTree API follows the
 [Oracle Code Conventions](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
 
-#### Classes/Interfaces
+### Classes/Interfaces
 
 * Names of classes or interfaces in the HappyTree API represent nouns and each
 spelled word has its first letter capitalized;
 * There are no "$", "_" and numbers.
 
-#### Methods
+### Methods
 
 * Method names usually indicate a verb (not necessarily);
 * The first letter must always be lowercase;
 * After the first spelled word, all words have the first letter capitalized;
 * There are no "$", "_" and numbers.
 
-#### Variables
+### Variables
 
 * Variable names must represent the context they have in a method or class;
 * The first letter must always be lowercase;
 * After the first spelled word, all words have the first letter capitalized;
 * There are no "$", "_" and numbers.
 
-#### Constants
+### Constants
 
 * Method constants must follow the same rules as variables;
 * Class constants are all capitalized;
@@ -139,7 +139,7 @@ spelled word has its first letter capitalized;
 <code>DEFAULT_VERSION</code>;
 * There are no "$", "_" and numbers.
 
-### Indentation
+## Indentation
 
 Each hierarchy of code blocks must have the indentation of a single tab. The
 model follows:
@@ -176,9 +176,9 @@ public class Example {
 }  
 ```
 
-### Layout
+## Layout
 
-#### Brackets
+### Brackets
 
 Brackets are used beside the type instead of the variable.
 
@@ -206,7 +206,7 @@ public static void main(String args[]) {
 String names[] = new String[size-1];
 ```
 
-#### Parentheses
+### Parentheses
 
 There is no space between the parentheses and arguments or the parentheses and
 the name of the method.
@@ -251,7 +251,7 @@ if(!foo) {
 }
 ```
 
-#### Braces
+### Braces
 
 Braces always are used on the same line of a class or interface, method bodies
 and constructor bodies, *if* statement, *for-do-while* loop, *switch*, etc.
@@ -273,7 +273,7 @@ public static void main(String[] args)
 }
 ```
 
-#### Commenting
+### Commenting
 
 Comments are required only on API client interfaces. Contributors are free to
 add line comments to internal methods and classes if they consider it necessary;
@@ -282,6 +282,6 @@ however, such comments must not use the **Javadoc** format.
 For public classes and interfaces, the HappyTree API mandates the use of
 **Javadoc** as the official documentation standard.
 
-#### Edge margin
+### Edge margin
 
 The HappyTree API is coded with a line length of 80 characters.
