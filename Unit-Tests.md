@@ -8,7 +8,7 @@ In the first part, the unit tests structure will be shown. Lastly, this section
 will introduce how the collaborators can help us, by determining
 standards/recommendations of writing tests.
 
-### The unit tests structure
+## The unit tests structure
 
 Currently, the HappyTree API provides to the API client, four interfaces for
 handling trees. Each interface contains a set of services (methods) that help
@@ -22,7 +22,7 @@ are:
 
 With this in mind, the unit tests structure is based on two types of tests:
 
-#### Demo tests
+### Demo tests
 
 They are customized tests, free of any rule. Any collaborator can perform any
 type of tests for the HappyTree API here. The test classes are localized in:
@@ -31,7 +31,7 @@ type of tests for the HappyTree API here. The test classes are localized in:
 Already, there are **model** and **util** sub-packages, for better organization.
 You can feel free to create sub packages inside **demo**.
 
-#### API client interfaces tests
+### API client interfaces tests
 
 These tests are fundamental for each available service provided by their
 respective interfaces. So, each interface is represented by a package, and each
@@ -43,7 +43,7 @@ package can contain:
 * The suited test class to run all the tests from a package which represents
 an interface (mandatory).
 
-##### Nomenclature
+#### Nomenclature
 
 For each interface, it is adopted the following nomenclature, for example:
 **[TreeManager]**
@@ -69,7 +69,7 @@ is recommended. Example: **updateElement()**.
 | Alternative  | updateElement_nullIdElement()  |
 | Error  | updateElement_duplicateId()  |
 
-#### Main Test Class
+### Main Test Class
 
 The main test class of the HappyTree API is 
 [HappyTreeTest](https://github.com/madzera/happytree/blob/main/src/test/java/com/madzera/happytree/HappyTreeTest.java)
@@ -94,7 +94,7 @@ HappyTreeTest -> TreeManagerSuiteTest     -> TreeManagerTest
 
 ```
 
-### Standards
+## Standards
 
 Before starting, the most important recommendation is below:
 
@@ -119,7 +119,7 @@ convention, and define the following criteria within the comments:
  	* A quick description of what is expected from the test;
  	* The enumerated steps of what the test does.
  	
-#### Example
+### Example
 
 <p align="center">
   <img alt="Example of a test comment" src="[./.github/resources/ex_unit_test_comment.png](https://github.com/madzera/happytree/blob/main/.github/resources/ex_unit_test_comment.png)"/>
@@ -129,7 +129,7 @@ convention, and define the following criteria within the comments:
 * It is not recommended to change tests already implemented.
 * If your test is just a **demo**, it should be located in the demo package.
 
-### Questions
+## Questions
 
 Any questions regarding tests, create an **Issue** with the *question* or *test*
 labels.
