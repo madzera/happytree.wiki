@@ -2,7 +2,7 @@
 For you who want to contribute, here is some basic information about the
 project requirements, dependencies and build command.
 
-### Requirements
+## Requirements
 
 Because it acts on a specific layer of the architecture of a **Java Project**,
 the HappyTree API has a very limited list of requirements, so, in addition to
@@ -25,21 +25,21 @@ For a code contribution to be successful, it has to pass the following steps:
 2. **Unit Tests;**
 3. **Sonar Analysis.**
 
-### Dependencies
+## Dependencies
 
 The HappyTree API has two dependencies:
 
 * **JUnit 4.13.1** for unit tests;
 * **Jackson 2.20.0** for conversions from Java objects.
 
-### Code structure
+## Code structure
 
 HappyTree API is structured into different directories:
 
 - [`src/main`](https://github.com/madzera/happytree/tree/main/src/main/java/com/madzera/happytree): API code.
 - [`src/test`](https://github.com/madzera/happytree/tree/main/src/test/java/com/madzera/happytree): JUnit test code.
 
-### Build
+## Build
 
 For building, go to the project root folder and enter the following command:
 
