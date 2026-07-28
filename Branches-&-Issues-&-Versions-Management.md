@@ -21,7 +21,7 @@ branch, known as the version branch.** So, there will always be a connection
 among **Issue**, **Milestone** and **Branch** and this link is identified by the
 current version of the API being developed at the moment.
 
-### Milestones
+## Milestones
 
 Each milestone represents a version of the project and has an estimated date to
 be concluded. The project can have the same number of milestones as the project
@@ -30,7 +30,7 @@ versions, currently being at version **2.0.1**.
 The milestone is a concept used only for internal purposes; external
 collaborators cannot manage it.
 
-### Issues
+## Issues
 
 Any collaborator can create new issues. There are two ways of creating new
 issues:
@@ -105,7 +105,7 @@ labels provided by the HappyTree Team over time:
 | phase: testing  | Issue in testing phase  |
 | phase: done  | Issue completed and scheduled for the next release  |
 
-### Branches
+## Branches
 
 The HappyTree API strategy for handling development branches is based on
 versions. In other words, a version number drives the relationship among
@@ -147,7 +147,7 @@ is the GitHub Issue ID reported by any user. For example, if there is an Issue
   </a>
 </p>
 
-### Workflow
+## Workflow
 
 The user who wishes to contribute follows a workflow partially described in
 the previous sections. The workflow consists of creating or working on an
